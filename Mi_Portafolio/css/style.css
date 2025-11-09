@@ -1,0 +1,213 @@
+/* 🌸 Estilo general del portafolio de Michelle Falcones */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f9fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 💫 Encabezado */
+header {
+  background: linear-gradient(135deg, #a3bffa, #c084fc);
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fef08a;
+}
+
+/* 🌸 Sección hero (inicio) */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #fdf2f8, #e0e7ff);
+}
+
+.hero-texto {
+  max-width: 500px;
+  animation: fadeInUp 1s ease;
+}
+
+.hero-texto h2 {
+  font-size: 2rem;
+  color: #4c1d95;
+  margin-bottom: 15px;
+}
+
+.hero-texto p {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.boton {
+  background: #8b5cf6;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.boton:hover {
+  background: #7c3aed;
+}
+
+.hero-foto img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: 40px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.5s ease;
+}
+
+/* 💜 Sección general */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #6d28d9;
+}
+
+/* 🧠 Habilidades */
+.lista-habilidades {
+  list-style: none;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.lista-habilidades li {
+  background: #ede9fe;
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.lista-habilidades li:hover {
+  transform: scale(1.03);
+}
+
+/* 💼 Proyectos */
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.proyecto {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proyecto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.proyecto img {
+  width: 100%;
+  border-radius: 10px;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* 📞 Contacto */
+#contacto p {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+/* ⚡ Footer */
+footer {
+  background: #4c1d95;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+/* 🎬 Animaciones */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 📱 Adaptable a móviles */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-foto img {
+    margin: 20px 0 0 0;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
